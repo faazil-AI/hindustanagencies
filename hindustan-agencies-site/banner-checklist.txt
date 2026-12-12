@@ -1,0 +1,137 @@
+BANNER CHECKLIST
+DONE = your photo is already built into index.html. TODO = still showing a stock photo.
+To add or change a banner, send the photo(s) in chat with the section name.
+
+Banners done: 40   Banners to do: 56
+
+== Finolex Pipes ==
+  [DONE] Conduit Pipes
+  [DONE] Bend Slip Type
+  [DONE] Circular Box
+  [DONE] Deep Circular Boxes
+
+== Finolex Lighting ==
+  [DONE] Battens (covers: TS Batten, NXG Batten)
+  [DONE] Bulbs (covers: Sensor Bulb, Inverter Bulb, High Beam, LED Bulb B22/65K, Higher Watts)
+  [DONE] Junction Light
+  [DONE] Spotlight
+  [DONE] PVC Panels
+  [DONE] PVC Panels Tri Colour
+  [DONE] Eco Street Light PVC
+  [DONE] Eco Flood Light
+  [TODO] Bulk Head
+  [DONE] Rope
+  [TODO] Surface Light
+  [DONE] 2x2 Panel
+
+== Fans, Geysers and Other Accessories ==
+  [DONE] Ceiling Fans
+  [DONE] Table, Wall and Pedestal Fans
+  [DONE] Barney Fans
+  [TODO] Blowing Fans
+  [DONE] Smasher Fans
+  [DONE] Smasher Nuvo Fans
+  [DONE] Iron Boxes
+  [DONE] Immersion Heaters
+  [DONE] Geysers
+
+== Switch and Switchgear ==
+  [DONE] Metal Box
+  [DONE] Accessories
+  [DONE] MCB
+  [DONE] Isolators
+  [DONE] Distribution Boards
+
+== Finoultra Cable ==
+  [DONE] Cable
+
+== Single Core Wires ==
+  [DONE] Superex Green HR+FR
+  [DONE] Firex LSOH-EBXL
+  [DONE] Flamex HR+FR
+  [DONE] Q1 Flame Retardant
+  [DONE] FR HSF
+  [DONE] RR FR-LSH
+  [DONE] LSOH-EBXL
+
+== Flexibles - Multi Core (100 mtr) ==
+  [TODO] 1 Core
+  [TODO] 2 Core
+  [TODO] 3 Core
+  [TODO] 4 Core
+
+== Co-X Cable ==
+  [DONE] Co-X Cable
+
+== LAN Cable ==
+  [DONE] LAN Cable
+
+== Speaker Cable ==
+  [DONE] Speaker Cable (TWPL)
+
+== Telephone Cable ==
+  [DONE] Telephone Cable (0.5mm)
+
+== Submersible Flat Cable ==
+  [DONE] Submersible Flat Cable
+
+== Panasonic Lighting ==
+  [TODO] Battens
+  [TODO] LED Night Lamp Light
+  [TODO] LED Bulbs Range
+  [TODO] Emergency Bulb
+  [TODO] Spot Light
+  [TODO] Sensor Bulb
+  [TODO] LED Rope Lights
+  [TODO] Strip Light Range
+  [TODO] Drivers for Strip Light
+  [TODO] Flood Lights
+  [TODO] PC Street Lights Range
+  [TODO] Deep Recessed COB Light
+  [TODO] Deep Recessed COB Light (Tri CCT) White
+  [TODO] LED Down Light
+  [TODO] LED Down Light Tri CCT
+  [TODO] Anora Slim Hybrid PC Down Light R3
+  [TODO] Anora Slim Hybrid PC Down Light R4
+  [TODO] Anora Slim Hybrid PC Down Light Tri CCT R3
+  [TODO] LED Concealed Down Light
+  [TODO] LED Concealed Down Light Tri CCT
+  [TODO] Step LED Panel Light Alu
+  [TODO] Rimless Surface Panel Light
+  [TODO] Rimless Surface Panel Light Tri CCT
+  [TODO] Honeycomb Tri CCT
+  [TODO] Panel Light
+  [TODO] Modular Surface Light
+
+== Ziva Switches ==
+  [TODO] Switches
+  [TODO] Sockets and Regulators
+  [TODO] Plates
+  [TODO] Surface Boxes
+
+== Penta Modular Switches ==
+  [TODO] Zen Switches
+  [TODO] Gina Plates
+  [TODO] Sockets and Regulators
+  [TODO] Regular Switches
+
+== Roma Urban Switches ==
+  [TODO] Switches Black
+  [TODO] Switches G. Black
+  [TODO] Sockets and Regulators Black
+  [TODO] Sockets and Regulators G. Black
+  [TODO] Plates G. Pure White
+  [TODO] Plates Aqua Blue Glass
+  [TODO] Plates Starline Copper
+  [TODO] Switches White
+  [TODO] Sockets White
+  [TODO] Plates White
+
+== Rider Switches ==
+  [TODO] Switches and Sockets
+  [TODO] Plates Regency Glossy
+
+== Accessories ==
+  [TODO] Bells
+  [TODO] Accessories
+  [TODO] Fuse Units
